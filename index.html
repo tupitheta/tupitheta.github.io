@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tupitheta — Elite Tutoring for A-Level Maths, CS &amp; SAT</title>
+    <meta name="description" content="Tupitheta delivers exclusive 1-on-1 and online tutoring for A-Level Mathematics, Computer Science, and SAT. Premium results, guaranteed.">
+    <meta name="keywords" content="tutoring, A-Level, Mathematics, Computer Science, SAT, online tutoring, 1-on-1, private tutor">
+    <meta name="author" content="Tupitheta">
+    <meta property="og:title" content="Tupitheta — Elite Tutoring">
+    <meta property="og:description" content="Premium 1-on-1 and Online Tutoring for A-Level Mathematics, Computer Science & SAT.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Idiqlat&display=swap" rel="stylesheet">
+
+    <!-- GSAP -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+    <!-- ======================== NAVIGATION ======================== -->
+    <nav class="nav" id="main-nav">
+        <div class="nav__container">
+            <a href="#" class="nav__logo" id="nav-logo">
+                <span class="nav__logo-icon">π</span>
+                <span class="nav__logo-text">tupitheta</span>
+            </a>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="#services" class="nav__link">Expertise</a></li>
+                <li><a href="#why" class="nav__link">Why Us</a></li>
+                <li><a href="#faq" class="nav__link">FAQ</a></li>
+                <li><a href="#contact" class="nav__link nav__link--cta" id="nav-cta">Sign Up</a></li>
+            </ul>
+            <button class="nav__hamburger" id="nav-hamburger" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ======================== HERO ======================== -->
+    <header class="hero" id="hero">
+        <div class="hero__bg">
+            <div class="hero__dots"></div>
+        </div>
+        <div class="hero__content">
+            <p class="hero__tagline" id="hero-tagline">Exclusive Academic Excellence</p>
+            <h1 class="hero__title" id="hero-title">
+                <span class="hero__title-line">Where ambition</span>
+                <span class="hero__title-line">meets</span>
+                <span class="hero__title-line hero__title-line--accent">mastery.</span>
+            </h1>
+            <p class="hero__subtitle" id="hero-subtitle">
+                In-person and online 1-on-1 tutoring for <strong>A-Level Mathematics</strong>, 
+                <strong>Computer Science</strong> &amp; <strong>SAT</strong>.
+            </p>
+            <div class="hero__actions" id="hero-actions">
+                <a href="#contact" class="btn btn--primary" id="hero-cta">Begin Your Journey</a>
+                <a href="#services" class="btn btn--ghost" id="hero-explore">Explore Our Expertise</a>
+            </div>
+        </div>
+        <div class="hero__scroll-indicator" id="hero-scroll">
+            <span>Scroll</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ======================== SERVICES ======================== -->
+        <section class="services" id="services">
+            <div class="services__container">
+                <div class="section-header">
+                    <p class="section-header__tag">Our Expertise</p>
+                    <h2 class="section-header__title">Subjects we <span class="text-accent">dominate.</span></h2>
+                    <p class="section-header__desc">Each discipline, meticulously taught. Each concept, deeply understood.</p>
+                </div>
+                <div class="services__grid">
+                    <div class="service-card" id="service-maths">
+                        <div class="service-card__icon">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M32 4L4 18v28l28 14 28-14V18L32 4z" stroke="currentColor" stroke-width="2"/>
+                                <text x="32" y="40" text-anchor="middle" font-size="22" font-family="Sora" fill="currentColor" font-weight="700">∫</text>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">A-Level Mathematics</h3>
+                        <p class="service-card__desc">Pure Maths, Statistics &amp; Mechanics — rigorous, methodical, and perfectly structured for top marks.</p>
+                        <div class="service-card__topics">
+                            <span>Calculus</span>
+                            <span>Algebra</span>
+                            <span>Statistics</span>
+                            <span>Mechanics</span>
+                        </div>
+                    </div>
+                    <div class="service-card service-card--featured" id="service-cs">
+                        <div class="service-card__badge">Most Popular</div>
+                        <div class="service-card__icon">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M32 4L4 18v28l28 14 28-14V18L32 4z" stroke="currentColor" stroke-width="2"/>
+                                <text x="32" y="40" text-anchor="middle" font-size="20" font-family="monospace" fill="currentColor" font-weight="700">&lt;/&gt;</text>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">Computer Science</h3>
+                        <p class="service-card__desc">From algorithms to system architecture — we build programmers who think in solutions.</p>
+                        <div class="service-card__topics">
+                            <span>Algorithms</span>
+                            <span>OOP</span>
+                            <span>Data Structures</span>
+                            <span>Theory</span>
+                        </div>
+                    </div>
+                    <div class="service-card" id="service-sat">
+                        <div class="service-card__icon">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M32 4L4 18v28l28 14 28-14V18L32 4z" stroke="currentColor" stroke-width="2"/>
+                                <text x="32" y="40" text-anchor="middle" font-size="16" font-family="Outfit" fill="currentColor" font-weight="700">SAT</text>
+                            </svg>
+                        </div>
+                        <h3 class="service-card__title">SAT Preparation</h3>
+                        <p class="service-card__desc">Strategic test mastery — timing, technique, and the confidence to score in the top percentile.</p>
+                        <div class="service-card__topics">
+                            <span>Math</span>
+                            <span>Reading</span>
+                            <span>Writing</span>
+                            <span>Strategy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== WHY US ======================== -->
+        <section class="why" id="why">
+            <div class="why__container">
+                <div class="section-header">
+                    <p class="section-header__tag">The Tupitheta Difference</p>
+                    <h2 class="section-header__title">Why the best <span class="text-accent">choose us.</span></h2>
+                </div>
+                <div class="why__grid">
+                    <div class="why-card" id="why-format">
+                        <div class="why-card__number">01</div>
+                        <h3 class="why-card__title">In-Person & Online</h3>
+                        <p class="why-card__desc">Choose the environment where you learn best. We offer highly engaging in-person sessions as well as seamless online classes.</p>
+                    </div>
+                    <div class="why-card" id="why-1on1">
+                        <div class="why-card__number">02</div>
+                        <h3 class="why-card__title">1-on-1 Lessons</h3>
+                        <p class="why-card__desc">Absolute undivided attention. No crowded groups, just a bespoke curriculum tailored perfectly to your pacing and goals.</p>
+                    </div>
+                    <div class="why-card" id="why-results">
+                        <div class="why-card__number">03</div>
+                        <h3 class="why-card__title">Results, Guaranteed</h3>
+                        <p class="why-card__desc">We stake our reputation on your results. Our track record of top grades isn't a promise — it's a pattern.</p>
+                    </div>
+                    <div class="why-card" id="why-pilot">
+                        <div class="why-card__number">04</div>
+                        <h3 class="why-card__title">Try Us Out</h3>
+                        <p class="why-card__desc">
+                            Experience the Tupitheta difference firsthand at no cost. 
+                            <a href="#contact" class="text-accent underline">Book 1 free lesson with us today.</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== FAQ ======================== -->
+        <section class="faq" id="faq">
+            <div class="faq__container">
+                <div class="section-header">
+                    <p class="section-header__tag">FAQ</p>
+                    <h2 class="section-header__title">Common <span class="text-accent">Questions.</span></h2>
+                </div>
+                <div class="faq__grid">
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>What subjects do you specialize in?</span>
+                            <span class="faq-item__icon">+</span>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>We specialize in A-Level Mathematics, Computer Science, and SAT Preparation. Our tutors are experts in these fields, ensuring you receive the highest quality instruction.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Do you offer group sessions?</span>
+                            <span class="faq-item__icon">+</span>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>While we prioritize focused 1-on-1 attention, we can accommodate group sessions upon agreement. This allows for a more collaborative learning environment if preferred.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>How do the online lessons work?</span>
+                            <span class="faq-item__icon">+</span>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>We use Google Meet for all online sessions. This platform allows for seamless communication, screen sharing, and interactive whiteboards, making the learning experience as effective as in-person.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>Where do the in-person lessons take place?</span>
+                            <span class="faq-item__icon">+</span>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>To make it convenient for you, we are willing to travel to your preferred location. Whether it's your home, a library, or a quiet cafe, we'll meet where you learn best.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-item__question">
+                            <span>How do I sign up for the free pilot lesson?</span>
+                            <span class="faq-item__icon">+</span>
+                        </button>
+                        <div class="faq-item__answer">
+                            <p>Simply send an email to <a href="mailto:tupitheta@gmail.com" class="text-accent">tupitheta@gmail.com</a> to request your risk-free trial session. We'll get back to you promptly to schedule your lesson.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================== CONTACT / CTA ======================== -->
+        <section class="contact" id="contact">
+            <div class="contact__container">
+                <div class="contact__content">
+                    <p class="section-header__tag">Ready to Excel?</p>
+                    <h2 class="contact__title">Your transformation <span class="text-accent">starts here.</span></h2>
+                    <p class="contact__desc">
+                        Reach out today and take the first step toward academic excellence. 
+                        We're just one message away.
+                    </p>
+                    <div class="contact__channels">
+                        <a href="https://wa.me/0771116216" target="_blank" rel="noopener" class="contact-channel" id="contact-whatsapp">
+                            <div class="contact-channel__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-channel__info">
+                                <span class="contact-channel__name">WhatsApp</span>
+                                <span class="contact-channel__action">Message us directly</span>
+                            </div>
+                            <span class="contact-channel__arrow">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </a>
+                        <a href="https://instagram.com/tupitheta" target="_blank" rel="noopener" class="contact-channel" id="contact-instagram">
+                            <div class="contact-channel__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-channel__info">
+                                <span class="contact-channel__name">Instagram</span>
+                                <span class="contact-channel__action">Follow our journey</span>
+                            </div>
+                            <span class="contact-channel__arrow">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </a>
+                        <a href="https://forms.gle/A3jJinfyP5EBayRC7" target="_blank" rel="noopener" class="contact-channel" id="contact-enroll">
+                            <div class="contact-channel__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-channel__info">
+                                <span class="contact-channel__name">Sign Up</span>
+                                <span class="contact-channel__action">Fill out our sign up form</span>
+                            </div>
+                            <span class="contact-channel__arrow">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </a>
+                        <a href="mailto:tupitheta@gmail.com" class="contact-channel" id="contact-email">
+                            <div class="contact-channel__icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-channel__info">
+                                <span class="contact-channel__name">Send an email</span>
+                                <span class="contact-channel__action">tupitheta@gmail.com</span>
+                            </div>
+                            <span class="contact-channel__arrow">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer" id="footer">
+        <div class="footer__container">
+            <div class="footer__brand">
+                <a href="#" class="footer__logo">
+                    <span class="footer__logo-icon">π</span>
+                    <span class="footer__logo-text">tupitheta</span>
+                </a>
+                <p class="footer__tagline">Where ambition meets mastery.</p>
+            </div>
+            <div class="footer__links">
+                <a href="#services">Expertise</a>
+                <a href="#why">Why Us</a>
+                <a href="#faq">FAQ</a>
+                <a href="#pricing">Investment</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Tupitheta. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js?v=2"></script>
+</body>
+</html>
