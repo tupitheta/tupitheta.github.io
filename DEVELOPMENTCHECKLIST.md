@@ -1,12 +1,14 @@
 # Development Checklist — Tupitheta Website
 
 ## Design System
+
 - [x] Define CSS custom properties (colors, spacing, typography)
 - [x] Import Google Fonts (Sora, Plus Jakarta Sans)
 - [x] Establish responsive breakpoints
 - [x] Create reusable utility classes
 
 ## Sections
+
 - [x] **Navigation**: Sticky glassmorphic nav with scroll state change
 - [x] **Hero**: Massive Sora typography, GSAP entrance, gradient background
 - [x] **Stats**: Animated counting numbers (students, pass rate, etc.)
@@ -16,6 +18,7 @@
 - [x] **Contact & Footer**: WhatsApp, Instagram, Google Form links
 
 ## Animations
+
 - [x] Hero text staggered reveal (GSAP Timeline)
 - [x] Scroll-triggered fade-up for all sections
 - [x] Stat counter animation on scroll into view
@@ -24,12 +27,14 @@
 - [x] Smooth section transitions
 
 ## Responsiveness
+
 - [x] Desktop (1200px+)
 - [x] Tablet (768px – 1199px)
 - [x] Mobile (< 768px)
 - [x] Navigation collapses to hamburger on mobile
 
 ## SEO & Performance
+
 - [x] Proper `<title>` and `<meta>` description
 - [x] Single `<h1>` tag
 - [x] Semantic HTML5 elements (header, main, section, footer)
@@ -37,11 +42,13 @@
 - [x] GSAP loaded from CDN (minimal bundle)
 
 ## External Links
-- [ ] WhatsApp link configured with correct phone number
-- [ ] Instagram profile link set
-- [ ] Google Form enrollment link set
+
+- [x] WhatsApp link configured with correct phone number
+- [x] Instagram profile link set
+- [x] Google Form enrollment link set
 
 ## Deployment
-- [ ] Push to GitHub
-- [ ] Enable GitHub Pages (main branch, root)
-- [ ] Verify live URL
+
+- [x] Push to GitHub
+- [x] Enable GitHub Pages (main branch, root)
+- [x] Verify live URL

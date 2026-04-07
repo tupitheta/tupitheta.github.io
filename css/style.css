@@ -116,6 +116,22 @@ img {
     border: 0;
 }
 
+/* Scroll offset for fixed nav */
+section[id] {
+    scroll-margin-top: 5rem;
+}
+
+/* ── Section Reveal Animations ── */
+.reveal-section {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.reveal-child {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
 /* ── Buttons ── */
 .btn {
     display: inline-flex;
@@ -296,11 +312,13 @@ img {
     transition: width var(--transition-base);
 }
 
-.nav__link:hover {
+.nav__link:hover,
+.nav__link--active {
     color: var(--clr-white);
 }
 
-.nav__link:hover::after {
+.nav__link:hover::after,
+.nav__link--active::after {
     width: 100%;
 }
 
@@ -685,6 +703,72 @@ img {
     position: absolute;
     top: var(--space-md);
     right: var(--space-lg);
+    transition: color 0.5s var(--ease-out), text-shadow 0.5s var(--ease-out), transform 0.5s var(--ease-out);
+}
+
+.why-card:hover .why-card__number {
+    color: rgba(195, 216, 9, 0.18);
+    text-shadow:
+        0 0 8px rgba(195, 216, 9, 0.1),
+        0 0 20px rgba(195, 216, 9, 0.06);
+    transform: scale(1.03);
+}
+
+/* ============================================================
+   BACK TO TOP
+   ============================================================ */
+.back-to-top {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 900;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.7rem 1.25rem;
+    background: rgba(30, 30, 30, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(195, 216, 9, 0.15);
+    border-radius: var(--radius-full);
+    color: var(--clr-gray-300);
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+    transition: opacity 0.4s var(--ease-out), transform 0.4s var(--ease-out), border-color 0.3s ease, background 0.3s ease;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: all;
+}
+
+.back-to-top:hover {
+    border-color: rgba(195, 216, 9, 0.4);
+    background: rgba(195, 216, 9, 0.08);
+    color: var(--clr-accent);
+}
+
+.back-to-top__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s var(--ease-out);
+}
+
+.back-to-top:hover .back-to-top__icon {
+    transform: translateY(-2px);
+}
+
+.back-to-top__icon svg {
+    width: 16px;
+    height: 16px;
 }
 
 .why-card__title {

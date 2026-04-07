@@ -80,7 +80,7 @@
 
     <main>
         <!-- ======================== SERVICES ======================== -->
-        <section class="services" id="services">
+        <section class="services reveal-section" id="services">
             <div class="services__container">
                 <div class="section-header">
                     <p class="section-header__tag">Our Expertise</p>
@@ -88,7 +88,7 @@
                     <p class="section-header__desc">Each discipline, meticulously taught. Each concept, deeply understood.</p>
                 </div>
                 <div class="services__grid">
-                    <div class="service-card" id="service-maths">
+                    <div class="service-card reveal-child" id="service-maths">
                         <div class="service-card__icon">
                             <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M32 4L4 18v28l28 14 28-14V18L32 4z" stroke="currentColor" stroke-width="2"/>
@@ -104,7 +104,7 @@
                             <span>Mechanics</span>
                         </div>
                     </div>
-                    <div class="service-card service-card--featured" id="service-cs">
+                    <div class="service-card service-card--featured reveal-child" id="service-cs">
                         <div class="service-card__badge">Most Popular</div>
                         <div class="service-card__icon">
                             <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -121,7 +121,7 @@
                             <span>Theory</span>
                         </div>
                     </div>
-                    <div class="service-card" id="service-sat">
+                    <div class="service-card reveal-child" id="service-sat">
                         <div class="service-card__icon">
                             <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <path d="M32 4L4 18v28l28 14 28-14V18L32 4z" stroke="currentColor" stroke-width="2"/>
@@ -142,29 +142,29 @@
         </section>
 
         <!-- ======================== WHY US ======================== -->
-        <section class="why" id="why">
+        <section class="why reveal-section" id="why">
             <div class="why__container">
                 <div class="section-header">
                     <p class="section-header__tag">The Tupitheta Difference</p>
                     <h2 class="section-header__title">Why the best <span class="text-accent">choose us.</span></h2>
                 </div>
                 <div class="why__grid">
-                    <div class="why-card" id="why-format">
+                    <div class="why-card reveal-child" id="why-format">
                         <div class="why-card__number">01</div>
                         <h3 class="why-card__title">In-Person & Online</h3>
                         <p class="why-card__desc">Choose the environment where you learn best. We offer highly engaging in-person sessions as well as seamless online classes.</p>
                     </div>
-                    <div class="why-card" id="why-1on1">
+                    <div class="why-card reveal-child" id="why-1on1">
                         <div class="why-card__number">02</div>
                         <h3 class="why-card__title">1-on-1 Lessons</h3>
                         <p class="why-card__desc">Absolute undivided attention. No crowded groups, just a bespoke curriculum tailored perfectly to your pacing and goals.</p>
                     </div>
-                    <div class="why-card" id="why-results">
+                    <div class="why-card reveal-child" id="why-results">
                         <div class="why-card__number">03</div>
                         <h3 class="why-card__title">Results, Guaranteed</h3>
                         <p class="why-card__desc">We stake our reputation on your results. Our track record of top grades isn't a promise — it's a pattern.</p>
                     </div>
-                    <div class="why-card" id="why-pilot">
+                    <div class="why-card reveal-child" id="why-pilot">
                         <div class="why-card__number">04</div>
                         <h3 class="why-card__title">Try Us Out</h3>
                         <p class="why-card__desc">
@@ -177,7 +177,7 @@
         </section>
 
         <!-- ======================== FAQ ======================== -->
-        <section class="faq" id="faq">
+        <section class="faq reveal-section" id="faq">
             <div class="faq__container">
                 <div class="section-header">
                     <p class="section-header__tag">FAQ</p>
@@ -234,7 +234,7 @@
         </section>
 
         <!-- ======================== CONTACT / CTA ======================== -->
-        <section class="contact" id="contact">
+        <section class="contact reveal-section" id="contact">
             <div class="contact__container">
                 <div class="contact__content">
                     <p class="section-header__tag">Ready to Excel?</p>
@@ -318,6 +318,17 @@
         </section>
     </main>
 
+    <!-- ======================== BACK TO TOP ======================== -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <span class="back-to-top__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="19" x2="12" y2="5"></line>
+                <polyline points="5 12 12 5 19 12"></polyline>
+            </svg>
+        </span>
+        Back to top
+    </button>
+
     <!-- ======================== FOOTER ======================== -->
     <footer class="footer" id="footer">
         <div class="footer__container">
@@ -332,7 +343,6 @@
                 <a href="#services">Expertise</a>
                 <a href="#why">Why Us</a>
                 <a href="#faq">FAQ</a>
-                <a href="#pricing">Investment</a>
                 <a href="#contact">Contact</a>
             </div>
             <div class="footer__bottom">
