@@ -124,12 +124,12 @@ section[id] {
 /* ── Section Reveal Animations ── */
 .reveal-section {
     opacity: 0;
-    transform: translateY(30px);
+    transform: translateY(6px);
 }
 
 .reveal-child {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(5px);
 }
 
 /* ── Buttons ── */
@@ -586,7 +586,7 @@ section[id] {
 }
 
 .service-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-4px);
     border-color: rgba(195, 216, 9, 0.15);
     box-shadow: 0 20px 60px rgba(0,0,0,0.4), 0 0 40px rgba(195, 216, 9, 0.05);
 }
@@ -691,7 +691,7 @@ section[id] {
 .why-card:hover {
     border-color: rgba(195, 216, 9, 0.15);
     background: rgba(195, 216, 9, 0.03);
-    transform: translateY(-4px);
+    transform: translateY(-2px);
 }
 
 .why-card__number {
@@ -738,7 +738,7 @@ section[id] {
     letter-spacing: 0.05em;
     cursor: pointer;
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(10px);
     pointer-events: none;
     transition: opacity 0.4s var(--ease-out), transform 0.4s var(--ease-out), border-color 0.3s ease, background 0.3s ease;
 }

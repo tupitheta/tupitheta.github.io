@@ -126,6 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
             y: 0,
             duration: 0.8,
             ease: 'power2.out',
+            clearProps: 'transform',
             scrollTrigger: {
                 trigger: section,
                 start: 'top 85%',
@@ -141,6 +142,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 duration: 0.6,
                 stagger: 0.12,
                 ease: 'power2.out',
+                clearProps: 'transform',
                 scrollTrigger: {
                     trigger: section,
                     start: 'top 75%',
