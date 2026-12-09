@@ -1,69 +1,48 @@
-# Tupitheta Tutoring Group
+# Tupitheta Tutoring Group: website
 
-> Premium 1-on-1 and Online Tutoring for A-Level Mathematics, Computer Science & SAT
+> Concepts explained clearer. 1-on-1 tutoring for AS & A Level Mathematics, Computer Science and SAT.
 
-## Overview
+Live at **https://tupitheta.github.io**, deployed by GitHub Pages from the `main` branch.
 
-Tupitheta is an exclusive tutoring company delivering elite-level academic support. This repository contains the source code for the [tupitheta.tutoringgroup](https://tupitheta.github.io/tupitheta.tutoringgroup/) website, deployed via GitHub Pages.
+## Pages
 
-## Tech Stack
+| File | Page |
+|------|------|
+| `index.html` | Home |
+| `courses.html` | Courses: method, overview table, course cards, how to register, FAQ |
+| `about.html` | About |
+| `contact.html` | Contact channels + FAQ |
 
-| Layer       | Technology                          |
-|-------------|-------------------------------------|
-| Structure   | Semantic HTML5                      |
-| Styling     | Vanilla CSS (Custom Properties)     |
-| Animation   | GSAP 3 + ScrollTrigger              |
-| Typography  | Sora (headings) + Plus Jakarta Sans |
-| Hosting     | GitHub Pages                        |
+## Editing content
 
-## Color Palette
+The pages are plain static HTML, generated from **`tools/build.js`** so that the nav, footer and FAQ stay identical on every page.
 
-| Name     | Hex       | Usage                          |
-|----------|-----------|--------------------------------|
-| Xanthous | `#f7b538` | Accents, CTAs, stat highlights |
-| Burgundy | `#780116` | Primary backgrounds, headings  |
-| Charcoal | `#1a1a1a` | Dark sections, footer          |
-| Cream    | `#faf7f0` | Light text backgrounds         |
+1. Edit the text in `tools/build.js`. Course cards live in the `courses` array, FAQs in `faqs`, and links (WhatsApp, form, email, Instagram) at the top.
+2. Run `node tools/build.js`.
+3. Commit and push. GitHub Pages updates within a minute or two.
 
-## Project Structure
+For a quick one-off text fix you can edit the `.html` file directly, but the next build will overwrite it.
+
+## Brand (from @tupitheta on Instagram)
+
+| Name | Hex | Use |
+|------|-----|-----|
+| Ink | `#181818` | Text, dark bands |
+| Cream | `#f3eee2` | Graph-paper background |
+| Paper | `#faf7ef` | Cards |
+| Gold | `#d99a24` | Accents, buttons, title blocks |
+| Magenta | `#e8105a` | The neon π mark (use sparingly) |
+
+Fonts: Oswald (headings), Plus Jakarta Sans (body), JetBrains Mono (labels).
+
+## Files
 
 ```
-tupitheta.tutoringgroup/
-├── index.html              # Main landing page
-├── css/
-│   └── style.css           # Design system & all styles
-├── js/
-│   └── main.js             # GSAP animations & interactions
-├── README.md               # This file
-└── DEVELOPMENTCHECKLIST.md  # Feature tracking
+css/site.css      styles
+js/site.js        mobile menu, scroll reveal
+assets/favicon.svg
+preview.png       social-share image (1200×630)
+tools/build.js    page generator
 ```
 
-## Local Development
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/tupitheta/tupitheta.tutoringgroup.git
-   ```
-2. Open `index.html` directly in a browser, or serve locally:
-   ```bash
-   npx serve .
-   ```
-3. Edit content directly in `index.html`. Styles live in `css/style.css` and animations in `js/main.js`.
-
-## Deployment (GitHub Pages)
-
-1. Push all changes to the `main` branch.
-2. Go to **Settings → Pages** in the GitHub repository.
-3. Set **Source** to `Deploy from a branch` → `main` → `/ (root)`.
-4. The site will be live at `https://<username>.github.io/tupitheta.tutoringgroup/`.
-
-## Editing Content
-
-- **Stats / Numbers**: Search for `data-target` attributes in `index.html` to update the animated counters.
-- **WhatsApp Link**: Update the `href` on the WhatsApp button with your phone number.
-- **Instagram Link**: Update the `href` on the Instagram icon.
-- **Google Form Link**: Update the `href` on the enrollment CTA.
-
-## License
-
-© 2026 Tupitheta. All rights reserved.
+© The Tupitheta Tutoring Group
